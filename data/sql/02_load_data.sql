@@ -1,0 +1,6 @@
+\copy hosp.patients          FROM 'data/hosp/patients.csv'          WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hosp.admissions        FROM 'data/hosp/admissions.csv'        WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hosp.d_icd_diagnoses   FROM 'data/hosp/d_icd_diagnoses.csv'   WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hosp.diagnoses_icd     FROM 'data/hosp/diagnoses_icd.csv'     WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy hosp.transfers         FROM 'data/hosp/transfers.csv'         WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
+\copy icu.icustays           FROM 'data/icu/icustays.csv'           WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')
